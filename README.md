@@ -79,5 +79,3 @@ Instant mobile game top-ups for players in Madagascar (PUBG Mobile, Free Fire, m
 Want to build with AI agents in Madagascar? Reach out.
 
 - 🌐 [magicgame.store](https://magicgame.store)
-- 📘 Facebook: *add link*
-- 💼 LinkedIn: *add link*
