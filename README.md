@@ -1,46 +1,83 @@
-<!-- ✏️ CUSTOMIZE: replace name/dates inside assets/certificate.svg, and @selneker links below -->
+<h1 align="center">Hi, I'm Selneker 👋</h1>
 
-<div align="center">
-  <img src="assets/certificate.svg" width="760" alt="selneker — participant certificate banner"/>
-</div>
+<p align="center">
+  <b>Founder of <a href="https://magicgame.store">magicgame.store</a> — building a real business with AI agents from Madagascar 🇲🇬</b>
+</p>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/digital_breakthrough_%E2%86%91-season:_AI-00E676?style=for-the-badge&labelColor=161817&color=00E676"/>
-  <img src="https://img.shields.io/badge/RUSSIA_—-land_of_opportunities-D94F7B?style=for-the-badge&labelColor=FFFFFF&color=D94F7B"/>
-  <img src="https://komarev.com/ghpvc/?username=selneker&color=00e676&label=profile+views&style=for-the-badge&labelColor=161817"/>
-</div>
+<p align="center">
+  <a href="https://magicgame.store"><img src="https://img.shields.io/badge/Website-magicgame.store-555555?style=flat-square" alt="Website"></a>
+  <img src="https://img.shields.io/badge/Based_in-Antananarivo,_Madagascar-555555?style=flat-square" alt="Location">
+</p>
 
-<div align="center">🟩🟩🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛</div>
+---
 
-## 🟩 Participant stats
+## About me
 
-| 📊 &nbsp; GitHub stats | 🔥 &nbsp; Streak |
-|:---:|:---:|
-| <img src="https://github-readme-stats.vercel.app/api?username=selneker&show_icons=true&bg_color=161817&title_color=00E676&text_color=FFFFFF&icon_color=00E676&border_color=00E676&hide_border=false"/> | <img src="https://streak-stats.demolab.com?user=selneker&background=161817&border=00E676&ring=00E676&fire=00E676&currStreakLabel=00E676&sideLabels=FFFFFF&sideNums=FFFFFF&dates=9EA0A0"/> |
+- 🚀 Solo founder of **Magic Game Store**, a live e-commerce store for mobile game top-ups in Madagascar
+- 🤖 I'm not a classic developer: I build and run the whole product by directing a team of AI agents
+- 🌍 Building the Claude builders community in Madagascar
+- 💬 Malagasy · French · English
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=selneker&layout=compact&bg_color=161817&title_color=00E676&text_color=FFFFFF&border_color=00E676"/>
-</div>
+---
 
-## 🟩 Stack
+## How I build
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-161817?style=for-the-badge&logo=python&logoColor=00E676"/>
-  <img src="https://img.shields.io/badge/TypeScript-161817?style=for-the-badge&logo=typescript&logoColor=00E676"/>
-  <img src="https://img.shields.io/badge/React-161817?style=for-the-badge&logo=react&logoColor=00E676"/>
-  <img src="https://img.shields.io/badge/Node.js-161817?style=for-the-badge&logo=node.js&logoColor=00E676"/>
-  <img src="https://img.shields.io/badge/Docker-161817?style=for-the-badge&logo=docker&logoColor=00E676"/>
-  <img src="https://img.shields.io/badge/Linux-161817?style=for-the-badge&logo=linux&logoColor=00E676"/>
-</div>
+Every task has a unique ID and is tracked in GitHub issues and pull requests.
 
-## 🟩 Contact
+```mermaid
+flowchart LR
+    A[Plan] --> B[Validation]
+    B --> C[Code]
+    C --> D[Test]
+    D --> E[Review]
+    E -->|issue found| F[Debug]
+    F --> D
+    E -->|all green| G[Deploy]
+```
 
-<div align="center">
-  <img src="https://img.shields.io/badge/telegram-@selneker-161817?style=for-the-badge&logo=telegram&logoColor=00E676"/>
-  <img src="https://img.shields.io/badge/email-selneker%40gmail.com-161817?style=for-the-badge&logo=mail.ru&logoColor=00E676"/>
-  <br/><br/>
-  <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https%3A%2F%2Fgithub.com%2Fselneker&color=ffffff&bgcolor=161817" alt="QR → github.com/selneker"/>
-</div>
+- **Claude** plans and reviews
+- **Separate agents** handle backend and frontend
+- **A tester agent** runs end-to-end checks with Playwright
+- **I** validate every plan and decide what ships
 
-<div align="center">🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛🟩⬛</div>
-<div align="center"><sub>made of 🟩 pixels • season: AI • 2024–2026</sub></div>
+---
+
+## Featured project
+
+### 🎮 [Magic Game Store](https://magicgame.store)
+
+Instant mobile game top-ups for players in Madagascar (PUBG Mobile, Free Fire, more coming).
+
+| Feature | |
+|---|---|
+| Local payments | MVola, Orange Money, USDT |
+| Player-ID check | Automatic verification before delivery |
+| Admin alerts | Real-time web push, Telegram backup |
+| Security | Bot protection with Cloudflare Turnstile |
+| Quality | 540 automated tests |
+
+> The source code is private. See it live at **[magicgame.store](https://magicgame.store)**.
+
+---
+
+## Tech & tools
+
+![Python](https://img.shields.io/badge/Python-555555?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-555555?style=flat-square&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-555555?style=flat-square&logo=mongodb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-555555?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-555555?style=flat-square&logo=react&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-555555?style=flat-square&logo=cloudflare&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-555555?style=flat-square&logo=playwright&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-555555?style=flat-square&logo=claude&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-555555?style=flat-square&logo=fedora&logoColor=white)
+
+---
+
+## Let's connect
+
+Want to build with AI agents in Madagascar? Reach out.
+
+- 🌐 [magicgame.store](https://magicgame.store)
+- 📘 Facebook: *add link*
+- 💼 LinkedIn: *add link*
